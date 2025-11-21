@@ -1,0 +1,40 @@
+.story {
+   
+    margin-left: 15px;
+    margin-bottom: 290px;
+    margin-right: 15px;
+
+   
+}
+
+.f-section{
+    width:100%;
+
+  background-color: black;
+}
+
+img{
+  padding: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .story h2 {
+    font-size: 1.7rem;
+  }
+  .story p {
+    font-size: 0.95rem;
+  }
+  .footer-links {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .story {
+    padding: 0 10px;
+  }
+  .story p {
+    text-align: left;
+  }
+}

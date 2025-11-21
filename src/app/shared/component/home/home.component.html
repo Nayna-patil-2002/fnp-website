@@ -1,0 +1,106 @@
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://corporate.fnp.com/wp-content/uploads/2025/03/New-Year-1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://corporate.fnp.com/wp-content/uploads/2025/03/Onboarding-Kits-1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://corporate.fnp.com/wp-content/uploads/2025/03/Christmas.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+<ul class="info mb-20px">
+    <li>
+        <i class="bi bi-hand-thumbs-up-fill"></i>
+        <span>50M+</span>
+        <div>Happy customers globally</div>
+    </li>
+    <li>
+        <i class="bi bi-pie-chart-fill"></i>
+        <span>30+</span>
+        <div>years of gifting</div>
+        
+    </li>
+    <li>
+        <i class="bi bi-globe-americas-fill"></i>
+       <span>70+</span>
+       <div>Countries served worldwide</div>
+    </li>
+    <li>
+        <i class="bi bi-emoji-smile-fill"></i>
+        <span>19K+</span>
+        <div>Pincodes covered across India</div>
+    </li>
+    <li>
+        <i class="bi bi-person-square"></i>
+        <span>24x7</span>
+        <div>Customer support</div>
+    </li>
+</ul>
+<div class="text-center sec-hed">
+  <h1>How does it work?</h1>
+<p>Book your corporate gifts with 4 simple steps</p>
+
+</div>
+<div class="container-fluid">
+    <div class="row mb-5">
+        <div class="col-md-3" *ngFor="let home of homeInfoArr">
+            <div class="card h-100">
+                <div class="card-body">
+                   <div class="row mb-3 ">
+                    <div class="col-md-6 icon">
+                      <i class="{{home.icon}}"></i>
+                    </div>
+                    <div class="col-md-6 id text-right">
+                     <span>{{home.id}}</span> 
+                    </div>
+                   </div> 
+                  <h1>{{home.title}}</h1>  
+                  <p>{{home.content}}</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    
+        <footer class="f-section">
+     
+    <div class="row justify-content-center text-center">
+        <div class="col-md-6 mb-5 ">
+        
+        <img 
+          src="https://corporate.fnp.com/wp-content/themes/fnp-corporate-theme/images/logo.png"
+          alt="FNP Logo"
+          class="img-fluid mb-3"
+        >
+
+        <p>
+          Terms And Conditions |
+          Privacy Policy |
+          Shipping Disclaimer |
+          About us |
+          Our Clients
+        </p>
+
+        <p>© 2025 www.fnp.com all rights reserved</p>
+
+      </div>
+    </div>
+  
+</footer>
+  
+    
+</div>
+
+
+

@@ -1,0 +1,53 @@
+  <div class="container">
+    <div class="row mb-5">
+        <div class="col-md-4" *ngFor="let product of productArr">
+            <div class="card" [routerLink]="[product._id]">
+                <div class="card-body">
+                    <img [src]="product.images">
+                    <div class="product-card">
+                    <div class="action-icons">
+                      <i class="bi bi-heart-fill"
+                      [ngClass]="isFav ? 'bi-heart-fill active' : 'bi-heart'"
+                       (click)="toggleFav()"
+                      ></i>
+                      <i class="bi bi-cart"></i>
+                      <i class="bi bi-eye"></i>
+                   </div>
+                  </div>
+                </div>
+            </div>
+            <div>
+                <h2>{{product.title}}</h2>
+              <h3 class="text-danger mb-5"><span>{{product.total_price}}</span></h3>
+            </div>
+            
+        </div>
+    </div>
+  </div>
+
+  
+<footer class="f-section mt-10">
+     
+    <div class="row justify-content-center text-center">
+        <div class="col-md-6 mb-5 ">
+        
+        <img 
+          src="https://corporate.fnp.com/wp-content/themes/fnp-corporate-theme/images/logo.png"
+          alt="FNP Logo"
+          class="img-fluid mb-3"
+        >
+
+        <p>
+          Terms And Conditions |
+          Privacy Policy |
+          Shipping Disclaimer |
+          About us |
+          Our Clients
+        </p>
+
+        <p>© 2025 www.fnp.com all rights reserved</p>
+
+      </div>
+    </div>
+  
+</footer>

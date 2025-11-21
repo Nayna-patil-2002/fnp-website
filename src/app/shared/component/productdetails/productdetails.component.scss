@@ -1,0 +1,32 @@
+.large-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.thumb-img {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #ddd;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.thumb-img:hover {
+  border: 2px solid orange;
+}
+
+.f-section{
+  margin-top: 20px;
+    width:100%;
+   
+  background-color: black;
+}
+
+.f-section img{
+  padding: 20px;
+}
+
+
